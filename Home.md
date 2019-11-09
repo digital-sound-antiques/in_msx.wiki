@@ -22,6 +22,13 @@ Supported file extensions are blow.
 
 - See the [release](https://github.com/digital-sound-antiques/in_msx/releases) section of this repository.
 
+## Tips
+If you install Winamp to `Program Files` folder on Windows 8 or later, MSXplug's settings can not be persisted to in_msx.ini file.
+There is two ways to solve this.
+1. Install Winamp to user's private folder.
+2. Change security settings of in_msx.ini file
+  - open security page on in_msx.ini properties sheet, then give `write` permission to `User`.  
+  
 ## Acknowledgements
 MSXplug has been built with the following software. MSXplug's license depends on these software's license. We thank the authors for their great artifacts. We also thank the users for their comments and bug reports.
 
